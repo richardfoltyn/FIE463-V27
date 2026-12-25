@@ -51,7 +51,7 @@ Course material for spring term 2027 (V27) — Author: Richard Foltyn
 |------------------------|--------------|--------------------|
 | Mandatory assignment 1 | —            | Fri, Jan 29        |
 | Mandatory assignment 2 | Thu, Feb 4   | Wed, Feb 10        |
-| Group term paper 1     | Thu, Mar 4   | Wed, Mar 10        |
+| Group term paper 1     | Thu, Mar 4   | Fri, Mar 12        |
 | Group term paper 2     | Thu, Apr 8   | Wed, Apr 21        |
 | Group presentations    | —            | Last week of April |
 
