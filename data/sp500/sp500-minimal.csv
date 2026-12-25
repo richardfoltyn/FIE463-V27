@@ -1,0 +1,501 @@
+"symbol","name","sector","headquarters","founded_year","employees","revenue","net_income","profit_margin"
+"A","Agilent Technologies, Inc.","Health Care","Santa Clara, California",1999,18300,7551,1457,0.193
+"AAPL","Apple Inc.","Information Technology","Cupertino, California",1977,167000,478834,132175,0.276
+"ABBV","AbbVie Inc.","Health Care","North Chicago, Illinois",2013,57000,66014,10303,0.1567
+"ABNB","Airbnb, Inc.","Consumer Discretionary","San Francisco, California",2008,8200,13933,3207,0.2302
+"ABT","Abbott Laboratories","Health Care","North Chicago, Illinois",1888,122000,48229,4677,0.0975
+"ACGL","Arch Capital Group Ltd.","Financials","Hamilton, Bermuda",1995,8000,18778,4337,0.2331
+"ACN","Accenture plc","Information Technology","Dublin, Ireland",1989,815000,74878,8595,0.1148
+"ADBE","Adobe Inc.","Information Technology","San Jose, California",1982,"",26642,7293,0.2737
+"ADI","Analog Devices, Inc.","Information Technology","Wilmington, Massachusetts",1965,24800,15179,4997,0.3292
+"ADM","Archer-Daniels-Midland Company","Consumer Staples","Chicago, Illinois",1902,40798,84062,2483,0.0295
+"ADP","Automatic Data Processing, Inc.","Industrials","Roseland, New Jersey",1949,67000,22263,4526,0.2033
+"ADSK","Autodesk, Inc.","Information Technology","San Francisco, California",1982,14300,8097,1862,0.23
+"AEE","Ameren Corporation","Utilities","St. Louis, Missouri",1902,8913,8584,1599,0.1863
+"AEP","American Electric Power Company, Inc.","Utilities","Columbus, Ohio",1906,17581,23612,3356,0.1421
+"AFL","Aflac Incorporated","Financials","Columbus, Georgia",1955,12716,16600,3526,0.2124
+"AIG","American International Group, Inc.","Financials","New York City, New York",1919,22100,27791,3290,0.1184
+"AIZ","Assurant, Inc.","Financials","Atlanta, Georgia",1892,14800,13754,1064,0.078
+"AJG","Arthur J. Gallagher & Co.","Financials","Rolling Meadows, Illinois",1927,69041,15768,1699,0.1078
+"AKAM","Akamai Technologies, Inc.","Information Technology","Cambridge, Massachusetts",1998,11832,4390,388,0.0884
+"ALB","Albemarle Corporation","Materials","Charlotte, North Carolina",1994,7800,6153,515,0.1108
+"ALGN","Align Technology, Inc.","Health Care","Tempe, Arizona",1997,20180,4159,492,0.1183
+"ALL","The Allstate Corporation","Financials","Northbrook, Illinois",1931,53000,70230,11522,0.1657
+"ALLE","Allegion plc","Industrials","Dublin, Ireland",1908,13300,4391,691,0.1574
+"AMAT","Applied Materials, Inc.","Information Technology","Santa Clara, California",1967,41500,34446,10088,0.2929
+"AMCR","Amcor plc","Materials","Warmley, Bristol, United Kingdom",2019,75000,23890,1086,0.0455
+"AMD","Advanced Micro Devices, Inc.","Information Technology","Santa Clara, California",1969,31000,45436,7725,0.1677
+"AME","AMETEK, Inc.","Industrials","Berwyn, Pennsylvania",1930,22500,8192,1631,0.1991
+"AMGN","Amgen Inc.","Health Care","Thousand Oaks, California",1980,31500,38903,9391,0.2414
+"AMP","Ameriprise Financial, Inc.","Financials","Minneapolis, Minnesota",1894,13600,20137,4162,0.2067
+"AMT","American Tower Corporation","Real Estate","Boston, Massachusetts",1995,4866,11010,3313,0.301
+"AMZN","Amazon.com, Inc.","Consumer Discretionary","Seattle, Washington",1994,1638000,797455,134779,0.169
+"ANET","Arista Networks, Inc.","Information Technology","Santa Clara, California",2004,5115,11890,4752,0.3997
+"AON","Aon plc","Financials","London, United Kingdom",1982,60000,17681,3932,0.2224
+"AOS","A. O. Smith Corporation","Industrials","Milwaukee, Wisconsin",1916,11500,3803,495,0.1301
+"APA","APA Corporation","Energy","Houston, Texas",1954,1791,9237,2170,0.2349
+"APD","Air Products and Chemicals, Inc.","Materials","Upper Macungie Township, Pennsylvania",1940,19404,12991,532,0.041
+"APH","Amphenol Corporation","Information Technology","Wallingford, Connecticut",1932,170000,33047,5932,0.1795
+"APO","Apollo Global Management, Inc.","Financials","New York City, New York",1990,6140,30494,-851,-0.0301
+"APP","AppLovin Corporation","Communication Services","Palo Alto, California",2012,876,7609,5013,0.6589
+"APTV","Aptiv PLC","Consumer Discretionary","Schaffhausen, Switzerland",1994,140000,20590,1155,0.0374
+"ARES","Ares Management Corporation","Financials","Los Angeles, California",1977,4393,4981,282,0.0869
+"ATO","Atmos Energy Corporation","Utilities","Dallas, Texas",1906,5526,4980,1426,0.2864
+"AVGO","Broadcom Inc.","Information Technology","Palo Alto, California",1961,31000,106531,45466,0.4268
+"AVY","Avery Dennison Corporation","Materials","Mentor, Ohio",1935,35000,9364,708,0.0756
+"AWK","American Water Works Company, Inc.","Utilities","Camden, New Jersey",1886,7000,5343,1136,0.2126
+"AXON","Axon Enterprise, Inc.","Industrials","Scottsdale, Arizona",1993,5100,3417,258,0.0756
+"AXP","American Express Company","Financials","New York City, New York",1850,76800,72852,12092,0.1682
+"AZO","AutoZone, Inc.","Consumer Discretionary","Memphis, Tennessee",1979,79200,20671,2658,0.1286
+"BA","The Boeing Company","Industrials","Arlington, Virginia",1916,182000,94913,7310,0.0807
+"BAC","Bank of America Corporation","Financials","Charlotte, North Carolina",1998,210000,114875,30763,0.2806
+"BALL","Ball Corporation","Materials","Broomfield, Colorado",1880,16000,15135,529,0.0352
+"BAX","Baxter International Inc.","Health Care","Deerfield, Illinois",1931,37500,11611,-619,-0.0623
+"BBY","Best Buy Co., Inc.","Consumer Discretionary","Richfield, Minnesota",1966,82000,42765,1485,0.0347
+"BDX","Becton, Dickinson and Company","Health Care","Franklin Lakes, New Jersey",1897,62000,19457,1416,0.0588
+"BE","Bloom Energy Corporation","Industrials","San Jose, California",2001,2214,3830,518,0.1353
+"BEN","Franklin Templeton Inc.","Financials","San Mateo, California",1947,9900,9415,1016,0.1142
+"BF.B","Brown-Forman Corporation","Consumer Staples","Louisville, Kentucky",1870,4900,3894,718,0.1844
+"BG","Bunge Global SA","Consumer Staples","Chesterfield, Missouri",1818,34000,93468,1159,0.0124
+"BIIB","Biogen Inc.","Health Care","Cambridge, Massachusetts",1978,7500,10297,348,0.0338
+"BKNG","Booking Holdings Inc.","Consumer Discretionary","Norwalk, Connecticut",1996,25850,28126,7178,0.2552
+"BKR","Baker Hughes Company","Energy","Houston, Texas",2017,65600,28740,2898,0.1008
+"BLK","BlackRock, Inc.","Financials","New York City, New York",1988,26000,28542,6912,0.2422
+"BMY","Bristol-Myers Squibb Company","Health Care","New York City, New York",1989,32500,50033,9243,0.1847
+"BNY","The Bank of New York Mellon Corporation","Financials","New York City, New York",2007,46600,22002,6293,0.2974
+"BR","Broadridge Financial Solutions, Inc.","Industrials","Lake Success, New York",1962,16000,7556,1054,0.1394
+"BRK.B","Berkshire Hathaway Inc.","Financials","Omaha, Nebraska",1839,387800,395362,77084,0.195
+"BRO","Brown & Brown, Inc.","Financials","Daytona Beach, Florida",1939,22888,6814,1202,0.1788
+"BSX","Boston Scientific Corporation","Health Care","Marlborough, Massachusetts",1979,59000,21070,3502,0.1662
+"BX","Blackstone Inc.","Financials","New York City, New York",1985,5285,15468,3556,0.2299
+"BXP","BXP, Inc.","Real Estate","Boston, Massachusetts",1970,826,3236,533,0.1647
+"C","Citigroup Inc.","Financials","New York City, New York",1998,217000,83299,17861,0.2321
+"CAH","Cardinal Health, Inc.","Health Care","Dublin, Ohio",1971,58788,257752,1818,0.007
+"CARR","Carrier Global Corporation","Industrials","Palm Beach Gardens, Florida",2020,47000,22792,-1826,-0.079
+"CASY","Casey's General Stores, Inc.","Consumer Staples","Ankeny, Iowa",1967,23490,20045,787,0.0393
+"CAT","Caterpillar Inc.","Industrials","Irving, Texas",1925,118000,77773,11831,0.1521
+"CB","Chubb Limited","Financials","Zurich, Switzerland",1985,45000,61940,11228,0.1813
+"CBOE","Cboe Global Markets, Inc.","Financials","Chicago, Illinois",1973,1661,5278,1475,0.2805
+"CBRE","CBRE Group, Inc.","Real Estate","Dallas, Texas",1906,155000,45007,1381,0.0307
+"CCI","Crown Castle Inc.","Real Estate","Houston, Texas",1994,1500,4084,1080,0.2013
+"CCL","Carnival Corporation Ltd.","Consumer Discretionary","Miami, Florida",1972,"",27726,2973,0.1072
+"CDNS","Cadence Design Systems, Inc.","Information Technology","San Jose, California",1988,13800,6132,1381,0.2251
+"CDW","CDW Corporation","Information Technology","Vernon Hills, Illinois",1984,14800,24518,1099,0.0448
+"CEG","Constellation Energy Corporation","Utilities","Baltimore, Maryland",1999,15291,34250,4370,0.1276
+"CF","CF Industries Holdings, Inc.","Materials","Deerfield, Illinois",1946,2900,7940,2182,0.2748
+"CFG","Citizens Financial Group, Inc.","Financials","Providence, Rhode Island",1828,17609,8394,2126,0.2702
+"CHD","Church & Dwight Co., Inc.","Consumer Staples","Ewing, New Jersey",1847,5550,6246,775,0.1241
+"CHRW","C.H. Robinson Worldwide, Inc.","Industrials","Eden Prairie, Minnesota",1905,11479,18218,669,0.0367
+"CHTR","Charter Communications, Inc.","Communication Services","Stamford, Connecticut",1993,91900,55646,1390,0.025
+"CI","The Cigna Group","Health Care","Bloomfield, Connecticut",1982,65669,286317,5990,0.0209
+"CIEN","Ciena Corporation","Information Technology","Hanover, Maryland",1992,9189,6466,849,0.1312
+"CINF","Cincinnati Financial Corporation","Financials","Fairfield, Ohio",1950,5705,13275,2664,0.2007
+"CL","Colgate-Palmolive Company","Consumer Staples","New York City, New York",1806,33600,21285,2053,0.0964
+"CLX","The Clorox Company","Consumer Staples","Oakland, California",1913,9200,7196,677,0.0941
+"CMCSA","Comcast Corporation","Communication Services","Philadelphia, Pennsylvania",1963,179000,123005,11316,0.092
+"CME","CME Group Inc.","Financials","Chicago, Illinois",1848,3875,6956,4402,0.6348
+"CMG","Chipotle Mexican Grill, Inc.","Consumer Discretionary","Newport Beach, California",1993,140000,12713,1377,0.1083
+"CMI","Cummins Inc.","Industrials","Columbus, Indiana",1919,67400,35829,3319,0.0926
+"CMS","CMS Energy Corporation","Utilities","Jackson, Michigan",1886,8350,8975,862,0.0972
+"CNC","Centene Corporation","Health Care","St. Louis, Missouri",1984,61100,180409,1460,0.0081
+"CNP","CenterPoint Energy, Inc.","Utilities","Houston, Texas",1882,8794,9823,1155,0.1176
+"COF","Capital One Financial Corporation","Financials","Tysons Corner, Virginia",1994,77500,48893,10129,0.2223
+"COHR","Coherent Corp.","Information Technology","Saxonburg, Pennsylvania",1971,51478,7907,962,0.1218
+"COIN","Coinbase Global, Inc.","Financials","New York City, New York",2012,4951,5441,-702,-0.1289
+"COO","The Cooper Companies, Inc.","Health Care","San Ramon, California",1958,15000,4246,597,0.1405
+"COP","ConocoPhillips","Energy","Houston, Texas",2002,9600,68966,11521,0.1676
+"COR","Cencora, Inc.","Health Care","Conshohocken, Pennsylvania",1985,51000,337397,3484,0.0103
+"COST","Costco Wholesale Corporation","Consumer Staples","Issaquah, Washington",1976,355000,311614,9739,0.0312
+"CPAY","Corpay, Inc.","Financials","Atlanta, Georgia",2000,11800,5230,1231,0.2373
+"CPRT","Copart, Inc.","Industrials","Dallas, Texas",1982,21000,4722,1408,0.2981
+"CPT","Camden Property Trust","Real Estate","Houston, Texas",1981,1640,1573,1115,0.7107
+"CRH","CRH plc","Materials","Dublin, Ireland",1970,83032,38959,3556,0.0919
+"CRL","Charles River Laboratories International, Inc.","Health Care","Wilmington, Massachusetts",1947,18300,3977,40,0.0101
+"CRM","Salesforce, Inc.","Information Technology","San Francisco, California",1999,83334,45309,9610,0.2121
+"CRWD","CrowdStrike Holdings, Inc.","Information Technology","Austin, Texas",2011,12092,5745,97,0.0168
+"CSCO","Cisco Systems, Inc.","Information Technology","San Jose, California",1984,82400,66959,14959,0.2234
+"CSGP","CoStar Group, Inc.","Real Estate","Washington, D.C.",1987,8441,3674,179,0.0487
+"CSX","CSX Corporation","Industrials","Jacksonville, Florida",1980,21900,14942,3581,0.2397
+"CTAS","Cintas Corporation","Industrials","Mason, Ohio",1929,48100,11827,2108,0.1788
+"CTSH","Cognizant Technology Solutions Corporation","Information Technology","Teaneck, New Jersey",1994,359900,21891,2573,0.1175
+"CVNA","Carvana Co.","Consumer Discretionary","Tempe, Arizona",2012,23100,27451,1706,0.0622
+"CVS","CVS Health Corporation","Health Care","Woonsocket, Rhode Island",1996,219000,418158,11037,0.0264
+"CVX","Chevron Corporation","Energy","Houston, Texas",1879,43039,227179,26976,0.1187
+"D","Dominion Energy, Inc.","Utilities","Richmond, Virginia",1983,15200,19209,2661,0.1399
+"DAL","Delta Air Lines, Inc.","Industrials","Atlanta, Georgia",1929,100000,71800,3289,0.0458
+"DASH","DoorDash, Inc.","Consumer Discretionary","San Francisco, California",2012,31400,17061,1063,0.0623
+"DD","DuPont de Nemours, Inc.","Industrials","Wilmington, Delaware",2017,15000,7061,388,0.0426
+"DDOG","Datadog, Inc.","Information Technology","New York City, New York",2010,8100,4278,262,0.0612
+"DE","Deere & Company","Industrials","Moline, Illinois",1837,75000,47649,4860,0.102
+"DECK","Deckers Outdoor Corporation","Consumer Discretionary","Goleta, California",1973,6000,5577,1060,0.19
+"DELL","Dell Technologies Inc.","Information Technology","Round Rock, Texas",2016,97000,179129,15503,0.0866
+"DG","Dollar General Corporation","Consumer Staples","Goodlettsville, Tennessee",1939,194000,44121,1749,0.0396
+"DGX","Quest Diagnostics Incorporated","Health Care","Secaucus, New Jersey",1967,60000,11841,1125,0.0954
+"DHI","D.R. Horton, Inc.","Consumer Discretionary","Arlington, Texas",1978,14030,33043,2889,0.0874
+"DHR","Danaher Corporation","Health Care","Washington, D.C.",1969,58000,25608,4289,0.1691
+"DIS","The Walt Disney Company","Communication Services","Burbank, California",1923,180180,102344,9899,0.0967
+"DLR","Digital Realty Trust, Inc.","Real Estate","Austin, Texas",2004,4282,7081,886,0.1309
+"DLTR","Dollar Tree, Inc.","Consumer Staples","Chesapeake, Virginia",1986,150000,20396,1606,0.0784
+"DOC","Healthpeak Properties, Inc.","Real Estate","Denver, Colorado",1985,411,3065,377,0.1232
+"DOV","Dover Corporation","Industrials","Downers Grove, Illinois",1955,24000,8577,1163,0.136
+"DOW","Dow Inc.","Materials","Midland, Michigan",2019,31600,42613,-905,-0.021
+"DPZ","Domino's Pizza, Inc.","Consumer Discretionary","Ann Arbor, Michigan",1960,6200,5066,609,0.1203
+"DRI","Darden Restaurants, Inc.","Consumer Discretionary","Orlando, Florida",1938,209931,13552,1204,0.0882
+"DTE","DTE Energy Company","Utilities","Detroit, Michigan",1995,9490,16665,1365,0.0821
+"DUK","Duke Energy Corporation","Utilities","Charlotte, North Carolina",1904,26441,33365,5312,0.1616
+"DVA","DaVita Inc.","Health Care","Denver, Colorado",1979,78000,14168,895,0.0649
+"DVN","Devon Energy Corporation","Energy","Oklahoma City, Oklahoma",1971,2200,22112,3601,0.1628
+"DXCM","DexCom, Inc.","Health Care","San Diego, California",1999,11000,5104,991,0.1942
+"EBAY","eBay Inc.","Consumer Discretionary","San Jose, California",1995,12300,12394,2102,0.1694
+"ECHO","EchoStar Corporation","Communication Services","Englewood, Colorado",2008,12100,12167,9891,0.8129
+"ECL","Ecolab Inc.","Materials","Saint Paul, Minnesota",1923,48000,17372,2083,0.1199
+"ED","Consolidated Edison, Inc.","Utilities","New York City, New York",1823,15407,18072,2295,0.127
+"EFX","Equifax Inc.","Industrials","Atlanta, Georgia",1899,15000,6592,743,0.1127
+"EG","Everest Group, Ltd.","Financials","Hamilton, Bermuda",1973,3064,16197,1868,0.1168
+"EIX","Edison International","Utilities","Rosemead, California",1886,13725,18559,3636,0.196
+"EL","The Estée Lauder Companies Inc.","Consumer Staples","New York City, New York",1946,37950,15283,368,0.0241
+"ELV","Elevance Health, Inc.","Health Care","Indianapolis, Indiana",2014,96129,201832,5139,0.0255
+"EME","EMCOR Group, Inc.","Industrials","Norwalk, Connecticut",1994,44000,19838,1544,0.0778
+"EMR","Emerson Electric Co.","Industrials","Ferguson, Missouri",1890,70000,18982,2691,0.1418
+"EOG","EOG Resources, Inc.","Energy","Houston, Texas",1999,3400,29174,8186,0.2806
+"EQIX","Equinix, Inc.","Real Estate","Redwood City, California",1998,13716,10147,1648,0.1624
+"EQT","EQT Corporation","Energy","Pittsburgh, Pennsylvania",1888,1523,9150,2654,0.2901
+"ERIE","Erie Indemnity Company","Financials","Erie, Pennsylvania",1925,6667,4123,576,0.1398
+"ES","Eversource Energy","Utilities","Hartford, Connecticut",1966,10731,13757,1428,0.1038
+"ESS","Essex Property Trust, Inc.","Real Estate","San Mateo, California",1971,1686,1981,347,0.1753
+"ETN","Eaton Corporation plc","Industrials","Dublin, Ireland",1911,97303,31984,3897,0.1218
+"ETR","Entergy Corporation","Utilities","New Orleans, Louisiana",1913,12233,14035,2044,0.1456
+"EVRG","Evergy, Inc.","Utilities","Kansas City, Missouri",1909,4691,6381,1064,0.1667
+"EW","Edwards Lifesciences Corporation","Health Care","Irvine, California",1958,16000,6675,994,0.153
+"EXC","Exelon Corporation","Utilities","Chicago, Illinois",2000,20000,25940,2638,0.1017
+"EXE","Expand Energy Corporation","Energy","Oklahoma City, Oklahoma",1989,1600,12950,2753,0.2126
+"EXPD","Expeditors International of Washington, Inc.","Industrials","Seattle, Washington",1979,20463,13249,1041,0.0786
+"EXPE","Expedia Group, Inc.","Consumer Discretionary","Seattle, Washington",1996,16000,16226,2107,0.1298
+"EXR","Extra Space Storage Inc.","Real Estate","Salt Lake City, Utah",1977,8393,3521,1038,0.2953
+"F","Ford Motor Company","Consumer Discretionary","Dearborn, Michigan",1903,169000,186965,-7794,-0.0417
+"FANG","Diamondback Energy, Inc.","Energy","Midland, Texas",2007,1762,17662,2040,0.1162
+"FAST","Fastenal Company","Industrials","Winona, Minnesota",1967,21749,9079,1418,0.1562
+"FCX","Freeport-McMoRan Inc.","Materials","Phoenix, Arizona",1912,29000,26442,3436,0.1303
+"FDS","FactSet Research Systems Inc.","Financials","Norwalk, Connecticut",1978,12444,2512,550,0.2188
+"FDX","FedEx Corporation","Industrials","Memphis, Tennessee",1971,300000,94720,4426,0.0468
+"FDXF","FedEx Freight Holding Company, Inc.","Industrials","Memphis, Tennessee",1982,40000,8795,655,0.0745
+"FE","FirstEnergy Corp.","Utilities","Akron, Ohio",1997,11186,16045,1201,0.0748
+"FERG","Ferguson Enterprises Inc.","Industrials","Newport News, Virginia",1953,36000,32227,1947,0.0604
+"FFIV","F5, Inc.","Information Technology","Seattle, Washington",1996,6632,3417,722,0.2114
+"FICO","Fair Isaac Corporation","Information Technology","Bozeman, Montana",1956,3747,2535,835,0.3294
+"FIS","Fidelity National Information Services, Inc.","Financials","Jacksonville, Florida",1968,44000,12938,3464,0.2677
+"FISV","Fiserv, Inc.","Financials","Brookfield, Wisconsin",1984,"","","",""
+"FITB","Fifth Third Bancorp","Financials","Cincinnati, Ohio",1858,25069,11157,2418,0.2297
+"FIX","Comfort Systems USA, Inc.","Industrials","Houston, Texas",1997,22700,12543,1632,0.1301
+"FLEX","Flex Ltd.","Information Technology","Austin, Texas",1969,149686,30954,1037,0.0335
+"FOX","Fox Corporation","Communication Services","New York City, New York",2019,10550,17959,2029,0.113
+"FRT","Federal Realty Investment Trust","Real Estate","Rockville, Maryland",1962,314,1352,431,0.3259
+"FSLR","First Solar, Inc.","Information Technology","Tempe, Arizona",1999,7900,5014,1861,0.3712
+"FTNT","Fortinet, Inc.","Information Technology","Sunnyvale, California",2000,15540,7881,2282,0.2896
+"FTV","Fortive Corporation","Industrials","Everett, Washington",2016,10000,4396,658,0.1483
+"GD","General Dynamics Corporation","Industrials","Reston, Virginia",1899,117000,56520,4657,0.0824
+"GDDY","GoDaddy Inc.","Information Technology","Tempe, Arizona",1997,5845,5181,962,0.1856
+"GE","GE Aerospace","Industrials","Evendale, Ohio",1892,57000,52576,9202,0.1731
+"GEHC","GE HealthCare Technologies Inc.","Health Care","Chicago, Illinois",1994,54000,21637,2153,0.0995
+"GEN","Gen Digital Inc.","Information Technology","Tempe, Arizona",1982,3900,5228,1206,0.2307
+"GEV","GE Vernova Inc.","Industrials","Cambridge, Massachusetts",2024,78000,44040,10368,0.2354
+"GILD","Gilead Sciences, Inc.","Health Care","Foster City, California",1987,17000,30988,-3862,-0.1246
+"GIS","General Mills, Inc.","Consumer Staples","Golden Valley, Minnesota",1856,30000,18096,-464,-0.0256
+"GL","Globe Life Inc.","Financials","McKinney, Texas",1900,3695,6275,1185,0.1889
+"GLW","Corning Incorporated","Information Technology","Corning, New York",1851,67200,17719,2150,0.1213
+"GM","General Motors Company","Consumer Discretionary","Detroit, Michigan",1908,156000,186952,3875,0.0212
+"GNRC","Generac Holdings Inc.","Industrials","Waukesha, Wisconsin",1959,9400,4619,301,0.0652
+"GOOG","Alphabet Inc.","Communication Services","Mountain View, California",1998,204757,471098,235310,0.5003
+"GPC","Genuine Parts Company","Consumer Discretionary","Atlanta, Georgia",1925,65000,25333,31,0.0012
+"GPN","Global Payments Inc.","Financials","Atlanta, Georgia",2000,26000,11494,134,-0.1121
+"GRMN","Garmin Ltd.","Consumer Discretionary","Schaffhausen, Switzerland",1989,23000,7887,2017,0.2558
+"GS","The Goldman Sachs Group, Inc.","Financials","New York City, New York",1869,47500,71036,21242,0.3121
+"GWW","W.W. Grainger, Inc.","Industrials","Lake Forest, Illinois",1927,22100,19369,2163,0.1117
+"HAL","Halliburton Company","Energy","Houston, Texas",1919,46000,22476,2001,0.089
+"HAS","Hasbro, Inc.","Consumer Discretionary","Pawtucket, Rhode Island",1923,4520,5181,955,0.1844
+"HBAN","Huntington Bancshares Incorporated","Financials","Columbus, Ohio; Detroit, Michigan",1866,25898,9815,2324,0.2537
+"HCA","HCA Healthcare, Inc.","Health Care","Nashville, Tennessee",1968,230000,78701,6776,0.0861
+"HD","The Home Depot, Inc.","Consumer Discretionary","Atlanta, Georgia",1978,470000,171222,14339,0.0838
+"HIG","The Hartford Insurance Group, Inc.","Financials","Hartford, Connecticut",1810,19200,29586,4318,0.1557
+"HII","Huntington Ingalls Industries, Inc.","Industrials","Newport News, Virginia",2011,46000,13530,733,0.0542
+"HLT","Hilton Worldwide Holdings Inc.","Consumer Discretionary","Tysons Corner, Virginia",1919,182000,5179,1700,0.3283
+"HON","Honeywell International Inc.","Industrials","Charlotte, North Carolina",1906,101000,37743,8986,0.1868
+"HONA","Honeywell Aerospace Inc.","Industrials","Phoenix, Arizona",1914,30000,18026,2028,0.1125
+"HOOD","Robinhood Markets, Inc.","Financials","Menlo Park, California",2013,2900,5082,1984,0.3904
+"HPE","Hewlett Packard Enterprise Company","Information Technology","Houston, Texas",2015,65000,46739,4317,0.0948
+"HPQ","HP Inc.","Information Technology","Palo Alto, California",1939,50000,60527,2425,0.0401
+"HRL","Hormel Foods Corporation","Consumer Staples","Austin, Minnesota",1891,18000,12063,506,0.0419
+"HSIC","Henry Schein, Inc.","Health Care","Melville, New York",1932,25000,13734,421,0.0307
+"HST","Host Hotels & Resorts, Inc.","Real Estate","Bethesda, Maryland",1993,162,6253,936,0.1497
+"HSY","The Hershey Company","Consumer Staples","Hershey, Pennsylvania",1894,17550,12258,1794,0.1463
+"HUBB","Hubbell Incorporated","Industrials","Shelton, Connecticut",1888,19600,6594,908,0.1378
+"HUM","Humana Inc.","Health Care","Louisville, Kentucky",1961,67060,154185,1246,0.0081
+"HWM","Howmet Aerospace Inc.","Industrials","Pittsburgh, Pennsylvania",1888,25430,9731,2053,0.211
+"IBKR","Interactive Brokers Group, Inc.","Financials","Greenwich, Connecticut",1977,3283,7058,1177,0.1668
+"IBM","International Business Machines Corporation","Information Technology","Armonk, New York",1911,264300,69868,11160,0.1599
+"ICE","Intercontinental Exchange, Inc.","Financials","Atlanta, Georgia",2000,12842,10912,4162,0.3814
+"IDXX","IDEXX Laboratories, Inc.","Health Care","Westbrook, Maine",1983,11000,4662,1182,0.2536
+"IEX","IDEX Corporation","Industrials","Northbrook, Illinois",1988,8700,3658,536,0.1465
+"IFF","International Flavors & Fragrances Inc.","Materials","New York City, New York",1958,21500,10854,-1017,0.0168
+"ILMN","Illumina, Inc.","Health Care","San Diego, California",1998,8600,4539,895,0.1972
+"INCY","Incyte Corporation","Health Care","Wilmington, Delaware",1991,2844,6011,403,0.0671
+"INTC","Intel Corporation","Information Technology","Santa Clara, California",1968,81100,59892,-12032,-0.2009
+"INTU","Intuit Inc.","Information Technology","Mountain View, California",1983,18600,21917,4815,0.2197
+"INVH","Invitation Homes Inc.","Real Estate","Dallas, Texas",2012,1725,2857,680,0.2389
+"IP","International Paper Company","Materials","Memphis, Tennessee",1898,62602,24178,-3396,-0.1432
+"IQV","IQVIA Holdings Inc.","Health Care","Durham, North Carolina",1982,95000,17311,1394,0.0805
+"IR","Ingersoll Rand Inc.","Industrials","Davidson, North Carolina",1859,21000,8052,1385,0.172
+"IRM","Iron Mountain Incorporated","Real Estate","Portsmouth, New Hampshire",1951,29400,7799,459,0.0588
+"ISRG","Intuitive Surgical, Inc.","Health Care","Sunnyvale, California",1995,17021,11578,2957,0.2554
+"IT","Gartner, Inc.","Information Technology","Stamford, Connecticut",1979,19460,6444,954,0.1481
+"ITW","Illinois Tool Works Inc.","Industrials","Glenview, Illinois",1912,43000,16646,3228,0.1939
+"IVZ","Invesco Ltd.","Financials","Atlanta, Georgia",1935,7416,7135,-316,-0.011
+"J","Jacobs Solutions Inc.","Industrials","Dallas, Texas",1947,47300,15777,399,0.0242
+"JBHT","J.B. Hunt Transport Services, Inc.","Industrials","Lowell, Arkansas",1961,31750,13325,676,0.0507
+"JBL","Jabil Inc.","Information Technology","St. Petersburg, Florida",1966,140000,40195,1301,0.0324
+"JCI","Johnson Controls International plc","Industrials","Cork, Ireland",1885,84000,25666,2880,0.1112
+"JKHY","Jack Henry & Associates, Inc.","Financials","Monett, Missouri",1976,7300,2601,519,0.1996
+"JNJ","Johnson & Johnson","Health Care","New Brunswick, New Jersey",1886,138200,99335,16095,0.162
+"JPM","JPMorgan Chase & Co.","Financials","New York City, New York",2000,322964,190733,64527,0.3459
+"KDP","Keurig Dr Pepper Inc.","Consumer Staples","Burlington, Massachusetts",1981,50000,23128,1512,0.0712
+"KEY","KeyCorp","Financials","Cleveland, Ohio",1825,17562,7575,1969,0.2799
+"KEYS","Keysight Technologies, Inc.","Information Technology","Santa Rosa, California",2014,16700,7157,1514,0.2114
+"KHC","The Kraft Heinz Company","Consumer Staples","Chicago, Illinois; Pittsburgh, Pennsylvania",2015,35000,24778,-3467,-0.1399
+"KIM","Kimco Realty Corporation","Real Estate","Jericho, New York",1958,710,2197,716,0.3406
+"KKR","KKR & Co. Inc.","Financials","New York City, New York",1976,5043,23821,3252,0.1433
+"KLAC","KLA Corporation","Information Technology","Milpitas, California",1975,17000,14506,5258,0.3625
+"KMB","Kimberly-Clark Corporation","Consumer Staples","Irving, Texas",1872,36000,16566,1747,0.1993
+"KMI","Kinder Morgan, Inc.","Energy","Houston, Texas",1997,11028,18344,3585,0.1964
+"KO","The Coca-Cola Company","Consumer Staples","Atlanta, Georgia",1886,65900,51054,14629,0.2865
+"KR","The Kroger Co.","Consumer Staples","Cincinnati, Ohio",1883,400000,150341,3049,0.0204
+"L","Loews Corporation","Financials","New York City, New York",1959,13100,18782,1489,0.0793
+"LDOS","Leidos Holdings, Inc.","Industrials","Reston, Virginia",1969,50000,17795,1419,0.0797
+"LEN","Lennar Corporation","Consumer Discretionary","Miami, Florida",1954,"",30252,832,0.0275
+"LH","Labcorp Holdings Inc.","Health Care","Burlington, North Carolina",1978,71000,14594,1004,0.0688
+"LHX","L3Harris Technologies, Inc.","Industrials","Melbourne, Florida",2019,45000,23333,2011,0.0876
+"LII","Lennox International Inc.","Industrials","Richardson, Texas",1895,5400,5448,750,0.1376
+"LIN","Linde plc","Materials","Guildford, United Kingdom",1879,64512,36238,7007,0.1934
+"LITE","Lumentum Holdings Inc.","Information Technology","San Jose, California",2015,13757,3743,-6579,-1.7578
+"LLY","Eli Lilly and Company","Health Care","Indianapolis, Indiana",1876,50000,86462,27580,0.319
+"LMT","Lockheed Martin Corporation","Industrials","Bethesda, Maryland",1995,123000,79116,6513,0.0823
+"LNG","Cheniere Energy, Inc.","Energy","Houston, Texas",1996,1717,22672,3031,0.134
+"LNT","Alliant Energy Corporation","Utilities","Madison, Wisconsin",1917,2948,4504,934,0.2074
+"LOW","Lowe's Companies, Inc.","Consumer Discretionary","Mooresville, North Carolina",1904,300000,92375,6681,0.0725
+"LRCX","Lam Research Corporation","Information Technology","Fremont, California",1980,24300,26128,8450,0.3234
+"LULU","lululemon athletica inc.","Consumer Discretionary","Vancouver, Canada",1998,39000,10871,1303,0.1198
+"LUV","Southwest Airlines Co.","Industrials","Dallas, Texas",1967,73092,31546,1053,0.0334
+"LVS","Las Vegas Sands Corp.","Consumer Discretionary","Las Vegas, Nevada",1988,41000,13604,1612,0.1185
+"LYB","LyondellBasell Industries N.V.","Materials","Rotterdam, Netherlands",2007,18970,31964,1336,0.0405
+"LYV","Live Nation Entertainment, Inc.","Communication Services","Beverly Hills, California",2010,17700,27878,-24,0.0054
+"MA","Mastercard Incorporated","Financials","Harrison, New York",1966,39800,36288,16958,0.4673
+"MAA","Mid-America Apartment Communities, Inc.","Real Estate","Memphis, Tennessee",1977,2507,2225,384,0.1743
+"MAR","Marriott International, Inc.","Consumer Discretionary","Bethesda, Maryland",1927,414000,7581,2653,0.35
+"MAS","Masco Corporation","Industrials","Livonia, Michigan",1929,18000,7668,925,0.1208
+"MCD","McDonald's Corporation","Consumer Discretionary","Chicago, Illinois",1940,150000,27782,8995,0.3238
+"MCHP","Microchip Technology Incorporated","Information Technology","Chandler, Arizona",1989,17900,5603,727,0.1496
+"MCK","McKesson Corporation","Health Care","Irving, Texas",1833,41600,418790,4700,0.0112
+"MCO","Moody's Corporation","Financials","New York City, New York",1909,15636,8176,2883,0.3526
+"MDLZ","Mondelez International, Inc.","Consumer Staples","Chicago, Illinois",2012,91000,39898,4078,0.1022
+"MDT","Medtronic plc","Health Care","Galway, Ireland",1949,90000,37945,6659,0.1755
+"MET","MetLife, Inc.","Financials","New York City, New York",1868,46000,82560,4974,0.0621
+"META","Meta Platforms, Inc.","Communication Services","Menlo Park, California",2004,66775,241605,75249,0.3114
+"MGM","MGM Resorts International","Consumer Discretionary","Paradise, Nevada",1986,60000,17723,691,0.0392
+"MKC","McCormick & Company, Incorporated","Consumer Staples","Hunt Valley, Maryland",1889,14100,7686,1490,0.1939
+"MLM","Martin Marietta Materials, Inc.","Materials","Raleigh, North Carolina",1993,9600,7211,825,0.3188
+"MMM","3M Company","Industrials","Saint Paul, Minnesota",1902,60500,25247,3536,0.1401
+"MNST","Monster Beverage Corporation","Consumer Staples","Corona, California",2012,5773,9585,2172,0.2266
+"MO","Altria Group, Inc.","Consumer Staples","Richmond, Virginia",1985,5900,20634,8096,0.3933
+"MPC","Marathon Petroleum Corporation","Energy","Findlay, Ohio",2009,18500,175399,14618,0.0834
+"MPWR","Monolithic Power Systems, Inc.","Information Technology","Kirkland, Washington",1997,4501,3738,893,0.2389
+"MRK","Merck & Co., Inc.","Health Care","Kenilworth, New Jersey",1891,73000,67378,2453,0.0364
+"MRNA","Moderna, Inc.","Health Care","Cambridge, Massachusetts",2010,4700,2525,-2789,-1.1046
+"MRSH","Marsh & McLennan Companies, Inc.","Financials","New York City, New York",1905,95000,28459,4041,0.142
+"MRVL","Marvell Technology, Inc.","Information Technology","Santa Clara, California",1995,7480,10531,1432,0.1359
+"MS","Morgan Stanley","Financials","New York City, New York",1935,84000,79794,19848,0.2563
+"MSCI","MSCI Inc.","Financials","New York City, New York",1969,6259,3432,1384,0.4031
+"MSFT","Microsoft Corporation","Information Technology","Redmond, Washington",1975,223000,346445,142631,0.4117
+"MSI","Motorola Solutions, Inc.","Information Technology","Chicago, Illinois",1928,23000,12603,2084,0.1654
+"MTB","M&T Bank Corporation","Financials","Buffalo, New York",1856,21562,9464,2851,0.3187
+"MTD","Mettler-Toledo International Inc.","Health Care","Columbus, Ohio",1945,16600,4198,934,0.2225
+"MU","Micron Technology, Inc.","Information Technology","Boise, Idaho",1978,61000,183158,126940,0.6931
+"NCLH","Norwegian Cruise Line Holdings Ltd.","Consumer Discretionary","Miami-Dade County, Florida[3]",2011,44500,10163,833,0.082
+"NDAQ","Nasdaq, Inc.","Financials","New York City, New York",1971,9593,5780,2084,0.3606
+"NDSN","Nordson Corporation","Industrials","Westlake, Ohio",1935,8300,3076,584,0.1898
+"NEE","NextEra Energy, Inc.","Utilities","Juno Beach, Florida",1984,17400,28825,11637,0.4037
+"NEM","Newmont Corporation","Materials","Denver, Colorado",1921,17500,26606,9240,0.3473
+"NFLX","Netflix, Inc.","Communication Services","Los Gatos, California",1997,16000,49735,14767,0.2969
+"NI","NiSource Inc.","Utilities","Merrillville, Indiana",1912,7668,6958,941,0.1351
+"NKE","NIKE, Inc.","Consumer Discretionary","Washington County, Oregon",1964,73000,44487,2844,0.0639
+"NOC","Northrop Grumman Corporation","Industrials","West Falls Church, Virginia[2]",1994,95000,43591,4520,0.1037
+"NOW","ServiceNow, Inc.","Information Technology","Santa Clara, California",2003,29187,15431,1445,0.0936
+"NRG","NRG Energy, Inc.","Utilities","Houston, Texas",1992,16702,34956,1191,0.036
+"NSC","Norfolk Southern Corporation","Industrials","Atlanta, Georgia",1881,19300,12963,2681,0.207
+"NTAP","NetApp, Inc.","Information Technology","San Jose, California",1992,11700,7986,1566,0.1961
+"NTRS","Northern Trust Corporation","Financials","Chicago, Illinois",1889,23800,9332,2366,0.26
+"NUE","Nucor Corporation","Materials","Charlotte, North Carolina",1940,33000,38829,3583,0.0926
+"NVDA","NVIDIA Corporation","Information Technology","Santa Clara, California",1993,42000,361808,226257,0.6254
+"NVR","NVR, Inc.","Consumer Discretionary","Reston, Virginia",1980,6300,9414,1047,0.1112
+"NWS","News Corporation","Communication Services","New York City, New York",2013,21700,9165,620,0.0676
+"NXPI","NXP Semiconductors N.V.","Information Technology","Eindhoven, Netherlands",1953,32169,13798,3228,0.234
+"O","Realty Income Corporation","Real Estate","San Diego, California",1969,544,6216,1356,0.2181
+"ODFL","Old Dominion Freight Line, Inc.","Industrials","Thomasville, North Carolina",1934,20182,5787,1162,0.2008
+"OKE","ONEOK, Inc.","Energy","Tulsa, Oklahoma",1906,6326,43187,4067,0.0942
+"OKTA","Okta, Inc.","Information Technology","San Francisco, California",2009,6366,3165,374,0.1182
+"OMC","Omnicom Group Inc.","Communication Services","New York City, New York",1986,120000,24757,705,0.0285
+"ON","ON Semiconductor Corporation","Information Technology","Phoenix, Arizona",1999,22600,6369,689,0.1082
+"ORCL","Oracle Corporation","Information Technology","Austin, Texas",1977,141000,77808,17477,0.228
+"ORLY","O'Reilly Automotive, Inc.","Consumer Discretionary","Springfield, Missouri",1957,96820,18988,2710,0.1427
+"OTIS","Otis Worldwide Corporation","Industrials","Farmington, Connecticut",2020,72000,15135,1556,0.1028
+"OXY","Occidental Petroleum Corporation","Energy","Houston, Texas",1920,10412,24974,4525,0.3295
+"P","Everpure, Inc.","Information Technology","Santa Clara, California",2009,6400,4757,299,0.0628
+"PANW","Palo Alto Networks, Inc.","Information Technology","Santa Clara, California",2005,22339,12451,455,0.0365
+"PAYX","Paychex, Inc.","Industrials","Penfield, New York",1971,17600,6671,1812,0.2716
+"PCAR","PACCAR Inc","Industrials","Bellevue, Washington",1905,25900,29081,2762,0.095
+"PCG","PG&E Corporation","Utilities","Oakland, California",1905,29010,25775,2982,0.1157
+"PEG","Public Service Enterprise Group Incorporated","Utilities","Newark, New Jersey",1903,13189,12337,1766,0.1432
+"PEP","PepsiCo, Inc.","Consumer Staples","Purchase, New York",1898,306000,98241,10896,0.1109
+"PFE","Pfizer Inc.","Health Care","New York City, New York",1849,75000,63624,4038,0.0634
+"PFG","Principal Financial Group, Inc.","Financials","Des Moines, Iowa",1879,19700,16628,1977,0.1189
+"PG","The Procter & Gamble Company","Consumer Staples","Cincinnati, Ohio",1837,104000,87922,15736,0.1823
+"PGR","The Progressive Corporation","Financials","Mayfield Village, Ohio",1937,70053,91699,11622,0.1267
+"PH","Parker-Hannifin Corporation","Industrials","Cleveland, Ohio",1917,59850,22407,3724,0.1662
+"PHM","PulteGroup, Inc.","Consumer Discretionary","Atlanta, Georgia",1956,6506,15976,1796,0.1124
+"PKG","Packaging Corporation of America","Materials","Lake Forest, Illinois",1959,16800,9823,723,0.074
+"PLD","Prologis, Inc.","Real Estate","San Francisco, California",1983,2802,9894,4255,0.4307
+"PLTR","Palantir Technologies Inc.","Information Technology","Aventura, Florida",2003,4634,7288,3669,0.5034
+"PM","Philip Morris International Inc.","Consumer Staples","New York City, New York",2008,84900,43138,10681,0.2483
+"PNC","The PNC Financial Services Group, Inc.","Financials","Pittsburgh, Pennsylvania",1845,55572,24944,7532,0.3167
+"PNR","Pentair plc","Industrials","Worsley, United Kingdom",1966,9000,3966,596,0.1543
+"PNW","Pinnacle West Capital Corporation","Utilities","Phoenix, Arizona",1985,6610,5706,661,0.1159
+"PODD","Insulet Corporation","Health Care","Acton, Massachusetts",2000,5400,3189,429,0.1344
+"PPG","PPG Industries, Inc.","Materials","Pittsburgh, Pennsylvania",1883,43500,16692,1596,0.0941
+"PPL","PPL Corporation","Utilities","Allentown, Pennsylvania",1920,6546,9656,1313,0.1362
+"PRU","Prudential Financial, Inc.","Financials","Newark, New Jersey",1875,36607,61794,3827,0.0627
+"PSA","Public Storage","Real Estate","Glendale, California",1972,5770,5043,1696,0.3768
+"PSX","Phillips 66","Energy","Houston, Texas",2012,12600,168192,12567,0.0748
+"PTC","PTC Inc.","Information Technology","Boston, Massachusetts",1985,7305,2733,1033,0.378
+"PWR","Quanta Services, Inc.","Industrials","Houston, Texas",1997,69500,37289,1682,0.0451
+"PYPL","PayPal Holdings, Inc.","Financials","San Jose, California",1998,23800,34295,4727,0.1378
+"Q","Qnity Electronics, Inc.","Information Technology","Wilmington, Delaware",2025,10000,5490,558,0.1016
+"QCOM","QUALCOMM Incorporated","Information Technology","San Diego, California",1985,57000,43120,13628,0.316
+"RCL","Royal Caribbean Cruises Ltd.","Consumer Discretionary","Miami, Florida",1997,107950,19135,4552,0.2379
+"RDDT","Reddit, Inc.","Communication Services","San Francisco, California",2005,2555,3089,992,0.321
+"REG","Regency Centers Corporation","Real Estate","Jacksonville, Florida",1963,503,1716,512,0.3062
+"REGN","Regeneron Pharmaceuticals, Inc.","Health Care","Tarrytown, New York",1988,15410,16896,4817,0.2851
+"RF","Regions Financial Corporation","Financials","Birmingham, Alabama",1971,19968,7332,2213,0.3129
+"RJF","Raymond James Financial, Inc.","Financials","St. Petersburg, Florida",1962,20000,15808,2362,0.1498
+"RKT","Rocket Companies, Inc.","Financials","Detroit, Michigan",1985,23500,11832,1304,0.1102
+"RL","Ralph Lauren Corporation","Consumer Discretionary","New York City, New York",1967,15600,8538,1072,0.1256
+"RMD","ResMed Inc.","Health Care","San Diego, California",1989,11370,5733,1593,0.2779
+"ROIV","Roivant Sciences Ltd.","Health Care","New York City, New York",2014,721,41,-360,0.0
+"ROK","Rockwell Automation, Inc.","Industrials","Milwaukee, Wisconsin",1903,27000,8989,1405,0.1568
+"ROL","Rollins, Inc.","Industrials","Atlanta, Georgia",1948,22000,3988,526,0.1319
+"ROP","Roper Technologies, Inc.","Information Technology","Sarasota, Florida",1981,19400,8435,2591,0.3071
+"ROST","Ross Stores, Inc.","Consumer Discretionary","Dublin, California",1982,111000,25167,2753,0.1094
+"RSG","Republic Services, Inc.","Industrials","Phoenix, Arizona",1998,42000,17238,2227,0.1292
+"RTX","RTX Corporation","Industrials","Waltham, Massachusetts",1922,180000,95987,8403,0.0875
+"RVTY","Revvity, Inc.","Health Care","Waltham, Massachusetts",1937,11000,2942,253,0.0861
+"SBAC","SBA Communications Corporation","Real Estate","Boca Raton, Florida",1989,1844,2852,985,0.3454
+"SBUX","Starbucks Corporation","Consumer Discretionary","Seattle, Washington",1971,306000,37911,2527,0.0666
+"SCHW","The Charles Schwab Corporation","Financials","Westlake, Texas",1971,33900,27061,10256,0.3933
+"SHW","The Sherwin-Williams Company","Materials","Cleveland, Ohio",1866,64249,24912,2676,0.1074
+"SJM","The J. M. Smucker Company","Consumer Staples","Orrville, Ohio",1897,"",9110,237,0.026
+"SKYD","Skydance Corporation","Communication Services","New York City, New York",2025,17600,29433,-291,-0.0099
+"SLB","SLB N.V.","Energy","Houston, Texas",1926,109000,36887,3097,0.084
+"SMCI","Super Micro Computer, Inc.","Information Technology","San Jose, California",1993,7000,53991,3294,0.0677
+"SN","SharkNinja, Inc.","Consumer Discretionary","Needham, Massachusetts",1994,4143,7256,845,0.1164
+"SNA","Snap-on Incorporated","Industrials","Kenosha, Wisconsin",1920,13000,5265,1011,0.1921
+"SNDK","Sandisk Corporation","Information Technology","Milpitas, California",1988,11100,28971,19422,0.6704
+"SNPS","Synopsys, Inc.","Information Technology","Sunnyvale, California",1986,24800,9774,790,0.0808
+"SO","The Southern Company","Utilities","Atlanta, Georgia",1945,29502,31199,4993,0.16
+"SOLV","Solventum Corporation","Health Care","Saint Paul, Minnesota",2023,20584,8163,156,0.0191
+"SPG","Simon Property Group, Inc.","Real Estate","Indianapolis, Indiana",2003,3100,7154,4510,0.6309
+"SPGI","S&P Global Inc.","Financials","New York City, New York",1917,44500,16293,5207,0.306
+"SRE","Sempra","Utilities","San Diego, California",1998,15938,13592,3062,0.2253
+"STE","STERIS plc","Health Care","Dublin, Ireland",1985,17937,6166,827,0.1341
+"STLD","Steel Dynamics, Inc.","Materials","Fort Wayne, Indiana",1993,14400,22220,1960,0.0882
+"STT","State Street Corporation","Financials","Boston, Massachusetts",1792,51119,15495,3449,0.2378
+"STX","Seagate Technology Holdings plc","Information Technology","Dublin, Ireland",1979,30000,13799,4396,0.3186
+"STZ","Constellation Brands, Inc.","Consumer Staples","Rochester, New York",1945,9400,9209,1924,0.209
+"SW","Smurfit Westrock Plc","Materials","Dublin, Ireland",1934,96000,31484,473,0.015
+"SWK","Stanley Black & Decker, Inc.","Industrials","New Britain, Connecticut",1843,43500,15223,841,0.0553
+"SWKS","Skyworks Solutions, Inc.","Information Technology","Irvine, California",2002,10000,3960,172,0.0435
+"SYF","Synchrony Financial","Financials","Stamford, Connecticut",2003,20000,9783,3242,0.3407
+"SYK","Stryker Corporation","Health Care","Kalamazoo, Michigan",1941,56000,26300,3623,0.1378
+"SYY","Sysco Holdings Corporation","Consumer Staples","Houston, Texas",1969,75000,85149,1807,0.0212
+"T","AT&T Inc.","Communication Services","Dallas, Texas",1983,133030,128852,13094,0.1019
+"TDG","TransDigm Group Incorporated","Industrials","Cleveland, Ohio",1993,19100,10557,2048,0.1996
+"TDY","Teledyne Technologies Incorporated","Information Technology","Thousand Oaks, California",1960,15800,6520,1027,0.1575
+"TEL","TE Connectivity plc","Information Technology","Galway, Ireland",2007,90000,19885,3255,0.1636
+"TER","Teradyne, Inc.","Information Technology","North Reading, Massachusetts",1960,6600,5001,1373,0.2746
+"TFC","Truist Financial Corporation","Financials","Charlotte, North Carolina",1872,37833,18277,4869,0.2838
+"TGT","Target Corporation","Consumer Staples","Minneapolis, Minnesota",1902,400000,109502,4914,0.0449
+"TJX","The TJX Companies, Inc.","Consumer Discretionary","Framingham, Massachusetts",1987,377000,63198,6168,0.0976
+"TKO","TKO Group Holdings, Inc.","Communication Services","New York City, New York",2023,4000,5542,287,0.0518
+"TMO","Thermo Fisher Scientific Inc.","Health Care","Waltham, Massachusetts",2006,125000,47351,7072,0.1494
+"TMUS","T-Mobile US, Inc.","Communication Services","Bellevue, Washington",1994,75000,93816,11301,0.1205
+"TPL","Texas Pacific Land Corporation","Energy","Dallas, Texas",1888,114,968,588,0.6071
+"TPR","Tapestry, Inc.","Consumer Discretionary","New York City, New York",2017,12600,8193,1613,0.1968
+"TRGP","Targa Resources Corp.","Energy","Houston, Texas",2005,3570,18189,2435,0.1346
+"TRMB","Trimble Inc.","Information Technology","Westminster, Colorado",1978,11500,3848,-157,-0.0408
+"TROW","T. Rowe Price Group, Inc.","Financials","Baltimore, Maryland",1937,7640,7703,2131,0.284
+"TRV","The Travelers Companies, Inc.","Financials","New York City, New York",1853,34000,48921,8272,0.1703
+"TSCO","Tractor Supply Company","Consumer Discretionary","Brentwood, Tennessee",1938,54000,15942,977,0.0613
+"TSLA","Tesla, Inc.","Consumer Discretionary","Austin, Texas",2003,134785,103570,3220,0.0311
+"TSN","Tyson Foods, Inc.","Consumer Staples","Springdale, Arkansas",1935,124000,56419,453,0.008
+"TT","Trane Technologies plc","Industrials","Dublin, Ireland",1871,44000,23227,3203,0.1356
+"TTWO","Take-Two Interactive Software, Inc.","Communication Services","New York City, New York",1993,12909,6410,-240,-0.0375
+"TWLO","Twilio Inc.","Information Technology","San Francisco, California",2008,5625,5831,1273,0.2182
+"TXN","Texas Instruments Incorporated","Information Technology","Dallas, Texas",1930,33000,20766,7072,0.3425
+"TXT","Textron Inc.","Industrials","Providence, Rhode Island",1923,34000,15448,974,0.063
+"TYL","Tyler Technologies, Inc.","Information Technology","Plano, Texas",1966,7972,2481,335,0.1351
+"UAL","United Airlines Holdings, Inc.","Industrials","Chicago, Illinois",1967,117900,65553,3577,0.0546
+"UBER","Uber Technologies, Inc.","Industrials","San Francisco, California",2009,37300,56526,3465,0.0613
+"UDR","UDR, Inc.","Real Estate","Highlands Ranch, Colorado",1972,1420,1750,693,0.3987
+"UHS","Universal Health Services, Inc.","Health Care","King of Prussia, Pennsylvania",1979,102000,18353,1462,0.0796
+"ULTA","Ulta Beauty, Inc.","Consumer Discretionary","Bolingbrook, Illinois",1990,21382,13179,1231,0.0934
+"UNH","UnitedHealth Group Incorporated","Health Care","Eden Prairie, Minnesota",1977,390000,450059,15884,0.0353
+"UNP","Union Pacific Corporation","Industrials","Omaha, Nebraska",1862,28658,26363,7618,0.289
+"UPS","United Parcel Service, Inc.","Industrials","Sandy Springs, Georgia",1907,460000,91368,4422,0.0484
+"URI","United Rentals, Inc.","Industrials","Stamford, Connecticut",1997,28600,17496,2857,0.1633
+"USB","U.S. Bancorp","Financials","Minneapolis, Minnesota",1968,70000,27886,7999,0.3001
+"V","Visa Inc.","Financials","San Francisco, California",1958,34800,45903,23312,0.512
+"VEEV","Veeva Systems Inc.","Health Care","Pleasanton, California",2007,7928,3600,1083,0.3008
+"VICI","VICI Properties Inc.","Real Estate","New York City, New York",2017,28,4156,2346,0.5646
+"VLO","Valero Energy Corporation","Energy","San Antonio, Texas",1980,9785,146529,12908,0.0883
+"VLTO","Veralto Corporation","Industrials","Waltham, Massachusetts",2023,17000,5801,1002,0.1727
+"VMC","Vulcan Materials Company","Materials","Birmingham, Alabama",1909,11548,8009,1104,0.1378
+"VMRK","AvalonBay Communities, Inc.","Real Estate","Chicago, Illinois",1969,3011,3505,-89,-0.0254
+"VRSK","Verisk Analytics, Inc.","Industrials","Jersey City, New Jersey",1971,8000,3177,879,0.2768
+"VRSN","VeriSign, Inc.","Information Technology","Reston, Virginia",1995,926,1732,850,0.4907
+"VRT","Vertiv Holdings Co","Industrials","Westerville, Ohio",2016,34000,13117,2098,0.16
+"VRTX","Vertex Pharmaceuticals Incorporated","Health Care","Boston, Massachusetts",1989,6400,12952,3976,0.307
+"VST","Vistra Corp.","Utilities","Irving, Texas",2016,6390,20588,2515,0.1315
+"VTR","Ventas, Inc.","Real Estate","Chicago, Illinois",1998,542,6742,262,0.0389
+"VTRS","Viatris Inc.","Health Care","Pittsburgh, Pennsylvania",1961,30000,14727,-608,-0.0413
+"VYLR","Vylor Inc.","Consumer Staples","Johnston, Iowa",2026,21500,17652,866,0.043
+"VZ","Verizon Communications Inc.","Communication Services","New York City, New York",1983,93300,139387,16420,0.1178
+"WAB","Westinghouse Air Brake Technologies Corporation","Industrials","Pittsburgh, Pennsylvania",1999,31000,12214,1366,0.112
+"WAT","Waters Corporation","Health Care","Milford, Massachusetts",1958,15000,5610,99,0.0176
+"WDAY","Workday, Inc.","Information Technology","Pleasanton, California",2005,20941,10429,1236,0.1185
+"WDC","Western Digital Corporation","Information Technology","San Jose, California",1970,40000,14482,9913,0.692
+"WEC","WEC Energy Group, Inc.","Utilities","Milwaukee, Wisconsin",1896,7000,10324,1810,0.1753
+"WELL","Welltower Inc.","Real Estate","Toledo, Ohio",1970,712,13793,1667,0.1208
+"WFC","Wells Fargo & Company","Financials","San Francisco, California",1852,194369,83112,21977,0.2764
+"WM","Waste Management, Inc.","Industrials","Houston, Texas",1968,60500,26070,3070,0.1178
+"WMB","The Williams Companies, Inc.","Energy","Tulsa, Oklahoma",1908,5987,12677,3123,0.2466
+"WMT","Walmart Inc.","Consumer Staples","Bentonville, Arkansas",1962,2100000,745179,20878,0.028
+"WRB","W. R. Berkley Corporation","Financials","Greenwich, Connecticut",1967,8804,14867,1863,0.1253
+"WSM","Williams-Sonoma, Inc.","Consumer Discretionary","San Francisco, California",1956,19800,8114,1221,0.1504
+"WST","West Pharmaceutical Services, Inc.","Health Care","Exton, Pennsylvania",1923,10000,3397,639,0.1881
+"WTW","Willis Towers Watson Public Limited Company","Financials","London, United Kingdom",2016,48100,10274,1564,0.1522
+"WY","Weyerhaeuser Company","Real Estate","Seattle, Washington",1900,9500,6997,453,0.0647
+"WYNN","Wynn Resorts, Limited","Consumer Discretionary","Paradise, Nevada",2002,28500,7269,378,0.052
+"XEL","Xcel Energy Inc.","Utilities","Minneapolis, Minnesota",1909,11534,14873,2669,0.1794
+"XOM","ExxonMobil Holdings Corporation","Energy","Irving, Texas",1999,57900,388232,40622,0.1046
+"XYL","Xylem Inc.","Industrials","White Plains, New York",2011,22000,9059,1082,0.1194
+"XYZ","Block, Inc.","Financials","none",2009,10205,25646,461,0.018
+"YUM","Yum! Brands, Inc.","Consumer Discretionary","Louisville, Kentucky",1997,49000,8797,3443,0.3914
+"ZBH","Zimmer Biomet Holdings, Inc.","Health Care","Warsaw, Indiana",1927,17000,8570,767,0.0895
+"ZBRA","Zebra Technologies Corporation","Information Technology","Lincolnshire, Illinois",1969,10700,6141,602,0.098
+"ZTS","Zoetis Inc.","Health Care","Parsippany, New Jersey",1952,14500,9494,2507,0.2641
