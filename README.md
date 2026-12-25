@@ -28,7 +28,7 @@ Course material for spring term 2027 (V27) — Author: Richard Foltyn
 |  7   | Tue, Feb 16 | `L` | General equilibrium | [Notebook](lectures/lecture04/lecture04.ipynb), [PDF](lectures/lecture04/lecture04.pdf) | — |
 |      | Thu, Feb 18 | `W` | General equilibrium | [Notebook](workshops/workshop04/workshop04.ipynb), [PDF](workshops/workshop04/workshop04.pdf) | TBA |
 |  8   | Tue, Feb 23 | `L` | Overlapping-generations models (OLG) | [Notebook](lectures/lecture05/lecture05.ipynb), [PDF](lectures/lecture05/lecture05.pdf) | — |
-|      | Thu, Feb 25 | `L` | Intro to agentic AI | TBA | TBA |
+|      | Thu, Feb 25 | `L` | Introduction to agentic AI | TBA | TBA |
 |  9   | Tue, Mar 2  | `L` | Stochastic processes & wealth dynamics | [Notebook](lectures/lecture06/lecture06.ipynb), [PDF](lectures/lecture06/lecture06.pdf) | — |
 |      | Thu, Mar 4  | `W` | Stochastic processes & wealth dynamics | [Notebook](workshops/workshop06/workshop06.ipynb), [PDF](workshops/workshop06/workshop06.pdf) | TBA |
 
@@ -47,13 +47,13 @@ Course material for spring term 2027 (V27) — Author: Richard Foltyn
 
 ## Assessment
 
-|                        | Handout date    | Due date                |
-|------------------------|-----------------|-------------------------|
-| Mandatory assignment 1 | —               | Fri, January 29         |
-| Mandatory assignment 2 | Thu, February 4 | Wed, February 10        |
-| Group term paper 1     | Thu, March 4    | Wed, March 10           |
-| Group term paper 2     | Thu, April 8    | Wed, April 21           |
-| Group presentations    | —               | Last week of April |
+|                        | Handout date | Due date           |
+|------------------------|--------------|--------------------|
+| Mandatory assignment 1 | —            | Fri, Jan 29        |
+| Mandatory assignment 2 | Thu, Feb 4   | Wed, Feb 10        |
+| Group term paper 1     | Thu, Mar 4   | Wed, Mar 10        |
+| Group term paper 2     | Thu, Apr 8   | Wed, Apr 21        |
+| Group presentations    | —            | Last week of April |
 
 
 ## Guides
